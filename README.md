@@ -163,10 +163,6 @@ Simulation and hardware testing confirm:
 
 ---
 
-## License
-
-MIT — see [LICENSE](LICENSE)
-
 ## Acknowledgments
 
 Dr. M. Prabhakar, Centre for Smart Grid Technologies, VIT Chennai, for guidance throughout topology development and patent filing.
